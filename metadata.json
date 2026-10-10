@@ -1,0 +1,6 @@
+{
+  "name": "Cadence — Minimalist Student Study Planner",
+  "description": "Minimalist student study planner featuring single-day non-repeating subject scheduling, drag-and-drop task prioritization, automated missed-day cascading, Gemini AI subject agent, tabular and graph analytics, interactive quizzes, dark/light/system theme, and English, Hindi, and Telugu multilingual support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
